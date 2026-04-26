@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Портфолио</title>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="img/me.jpg" alt="Фото профиля" class="profile-pic">
+      <h1>Татьяна Полещук</h1>
+      <p>Всем привет я Полещук Татьяна Дмитриевна студентка ГПОАО АУ "Амурский Педагогический Колледж"4 курс специальности " Информационные системы и программирование". <br>
+         Учёба в колледже дает мне возможность каждый день узнавать что-то новое и расширять свои профессиональные навыки в сфере информационных технологий. За время обучения я приобрела опыт работы с различными программными продуктами и инструментами.
+
+В свободное время я увлекаюсь видеомонтажом, что позволяет мне развивать творческое мышление и навыки работы с медиаконтентом.
+
+На данный момент я уверенно работаю в следующих программах и технологиях:CorelDraw,Adobe Photoshop,1C:Enterprise,Python,SQL 
+
+Я стремлюсь постоянно совершенствовать свои знания и навыки, чтобы стать востребованным специалистом в области IT и успешно развиваться в выбранной сфере.</p>
+    </div>
+  </header>
+  <main>
+    <section class="achievements">
+      <h2>Мои грамоты</h2>
+      <div>
+        <h3>1 курс</h3>
+        <div class="photo-block achievements-block">
+          <img src="img/11.jpg" alt="Грамота 1">
+          <img src="img/12.jpg" alt="Грамота 2">
+        </div>
+      </div>
+      <div>
+        <h3>2 курс</h3>
+        <div class="photo-block achievements-block">
+          <img src="img/9.jpg" alt="Грамота 1">
+          <img src="img/10.jpg" alt="Грамота 2">
+          <img src="img/8.jpg" alt="Грамота 3">
+        </div>
+      </div>
+      <div>
+        <h3>3 курс</h3>
+        <div class="photo-block achievements-block">
+          <img src="img/5.jpg" alt="Грамота 1">
+          <img src="img/6.jpg" alt="Грамота 2">
+          <img src="img/7.jpg" alt="Грамота 3">
+          <img src="img/13.jpg" alt="Грамота 4">
+          <img src="img/14.jpg" alt="Грамота 5">
+        </div>
+      </div>
+      <div>
+        <h3>4 курс</h3>
+        <div class="photo-block achievements-block">
+          <img src="img/18.jpg" alt="Грамота 1">
+           <img src="img/4к.jpg" alt="Грамота 1">
+        </div>
+      </div>
+    </section>
+    <section class="projects">
+      <h2>Мои проекты</h2>
+      <div id="projects-block">
+        <h3>Видео</h3>
+        <div class="video-block">
+          <video controls>
+            <source src="img/1.MOV" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+          </video>
+          <video controls>
+            <source src="img/2.MOV" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+          </video>
+          <video controls>
+            <source src="img/3.MOV" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+          </video>
+          <video controls>
+            <source src="img/4.MOV" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+          </video>
+        </div>
+        <h3>Приложения на Python</h3>
+        <div class="photo-block-projects">
+          <img src="img/photo_5321150191677147973_x.jpg" alt="Приложение 1">
+          <img src="img/photo_5321150191677147974_x.jpg" alt="Приложение 2">
+          <img src="img/photo_5321150191677147975_x.jpg" alt="Приложение 3">
+          <img src="img/photo_5321150191677147976_x.jpg" alt="Приложение 4">
+          <img src="img/15.jpg" alt="Приложение 5">
+          <img src="img/16.jpg" alt="Приложение 6">
+          <img src="img/17.jpg" alt="Приложение 7">
+        </div>
+        <h3>Разработка базы данных «Библиотека» </h3>
+        <div class="photo-block-projects">
+          <img src="img/1000067840.jpg" alt="Приложение 1">
+          <img src="img/1000067841.jpg"  alt="Приложение 2">
+          <img src="img/1000067842.jpg" alt="Приложение 3">
+          <img src="img/1000067843.jpg" alt="Приложение 4">
+          <img src="img/1000067844.jpg" alt="Приложение 5">
+        </div>
+      </div>
+      <button class="toggle-button" onclick="toggleProjects()">Показать/Скрыть проекты</button>
+    </section>
+    <div class="button-container">
+      <button class="go-to-contact" onclick="navigateToContact()">Связаться со мной</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
